@@ -1,0 +1,101 @@
+ CREATE TABLE alunos
+id_aluno VARCHAR(50) PRIMARY KEY AUTO_INCREMENT,
+nome CHECK (120),
+email VARCHAR (50),UNIQUE,
+data_nascimento VARCHAR (50); DEFAULT;
+
+CREATE TABLE cursos
+id_curso VARCHAR (50)PRIMARY KEY AUTO_INCREMENT,
+nome_curso CHECK,
+carga_horaria VARCHAR (50),
+valor VARCHAR (80) NOT NULL;
+
+ INSERT INTO aluno
+(Ana Souza),
+id_Ana Souza VARCHAR(120),
+email VARCHAR (50), ana@gmail.com,
+DATA de nascimento 10/03/2005;
+
+INSERT INTO aluno
+(Bruno Lima),
+id_Bruno Lima VARCHAR (120),
+email VARCHAR (50), bruno@gmail.com,
+DATA de nascimento 21/07/2000;
+
+INSERT INTO aluno
+(Carla Mendes),
+id_Carla Mendes VARCHAR (120),
+email carla@gmail.com,
+DATA de nascimento 05/11/2003,
+
+INSERT INTO aluno
+(Daniel Rocha),
+id_Daniel Rocha VARCHAR (120),
+email daniel@gmail.com,
+DATA de nascimento 18/01/1997;
+
+INSERT INTO aluno
+(Amanda Silva),
+id_Amanda Silva VARCHAR (120),
+email amanda@gmail.com,
+DATA de nascimento 30/09/2006,
+
+
+INSERT INTO curso
+id_curso SQL Basico PRIMARY KEY AUTO_INCREMENT,
+carga horaria, 40 horas NOT NULL
+valor 299.90 VARCHAR (120);
+
+INSERT INTO curso
+id_curso Java fundamentos PRIMARY KEY AUTO_INCREMENT,
+carga horaria, 50 horas NOT NULL,
+valor 399.90 VARCHAR (120);
+
+INSERT INTO curso
+id_curso c# para iniciantes PRIMARY KEY AUTO_INCREMENT,
+carga horaria, 50 horas NOT NULL,
+valor 349.90 VARCHAR (120);
+
+INSERT INTO curso
+id_curso Banco de Ddos avançado PRIMARY KEY AUTO_INCREMENT,
+carga horaria, 80 horas NOT NULL,
+valor 499.90 VARCHAR (120);
+
+INSERT INTO curso
+id_curso Lógica de Programação PRIMARY KEY AUTO_INCREMENT,
+carga horaria, 30 horas NOT NULL,
+valor 199.90 VARCHAR (120);
+
+
+5 - ORDER BY dadosCursos ASC
+
+6 - SELECT nomeAluno, idade >21
+
+7 - SELECT nomeCurso, valor <400,00
+
+8 - SELECT nomeAluno, 'letra a'
+
+9 - SELECT nomeCurso, "Branco" FROM nome
+
+10 - SELECT nomealunos ASC
+
+11 - SELECT nomeCursos 
+FROM valor 
+ORDER BY valor DESK
+
+12 - UPDATE email
+SET
+WHERE Ana@gmail.com.br FROM id_aluno
+
+13 - UPDATE curso
+SET
+WHERE c# valor R$390,99
+
+14 - DELETE aluno
+id_aluno Daniel Rocha
+
+DESAFIO
+
+SELECT alunos
+idade
+nomeAluno, idade DESC
